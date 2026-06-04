@@ -1,4 +1,3 @@
-<img width="1907" height="917" alt="image" src="https://github.com/user-attachments/assets/c3088822-4b82-4e8d-9c1c-a9294f16ba06" />
+This project is a Product Management System developed using React.js and Vite. It provides a simple and interactive interface for managing product data. Users can add new products, view product details, search through products, and perform CRUD operations using a mock backend created with JSON Server. The application demonstrates React component architecture, state management with Hooks, API integration using Axios, and responsive UI design with Bootstrap.
 
-<img width="1907" height="915" alt="image" src="https://github.com/user-attachments/assets/2475fdf2-3ba7-4dc6-968f-6c97f1f5c554" />
-
+<img width="1299" height="840" alt="Screenshot 2026-06-04 210030" src="https://github.com/user-attachments/assets/e30d2599-74a9-4988-a05d-a558289a3a3f" />
