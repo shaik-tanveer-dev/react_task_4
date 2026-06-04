@@ -1,0 +1,89 @@
+/* ─── Product Grid ─── */
+.row.mt-4 {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.25rem;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.row.mt-4 > .col {
+  padding: 0 !important;
+  flex: unset !important;
+  max-width: unset !important;
+  width: unset !important;
+}
+
+/* ─── Product Card ─── */
+.product-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-dark);
+}
+
+.product-card .card-img-top {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-muted);
+}
+
+.product-card .card-body {
+  padding: 1rem;
+}
+
+.product-card h6 {
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.3rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.product-card p {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--accent-2);
+  margin-bottom: 0.85rem;
+  letter-spacing: 0.02em;
+}
+
+.btn-outline-danger {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  padding: 0.4rem 1rem;
+  cursor: pointer;
+  width: 100%;
+  transition: background var(--transition), border-color var(--transition), color var(--transition);
+}
+
+.btn-outline-danger:hover {
+  background: #fef2f2;
+  border-color: #e84b2a;
+  color: #e84b2a;
+}
+
+.btn-outline-danger:active {
+  background: #fee2e2;
+}

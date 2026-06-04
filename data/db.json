@@ -1,0 +1,23 @@
+{
+  "products": [
+    {
+      "name": "Shirt",
+      "image": "https://cdn.fcglcdn.com/brainbees/images/products/583x720/21529778b.webp",
+      "price": "499",
+      "id": "W65xrBxyzss"
+    },
+    {
+      "name": "pant",
+      "image": "https://media.istockphoto.com/id/510615049/photo/mens-trousers.jpg?s=612x612&w=0&k=20&c=gdVhFuzt-Kbk4NG8cjaL1afjKoz_Z5Wddv2ssHFg2bM=",
+      "price": "799",
+      "id": "-klY7bXcOOE"
+    },
+    {
+      "name": "watch",
+      "image": "https://i.ebayimg.com/images/g/98IAAeSwEz1qHsP~/s-l1600.webp",
+      "price": "1799",
+      "id": "SgVE4EC8ETY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
